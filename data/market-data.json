@@ -1,66 +1,66 @@
 {
   "source": "腾讯公开行情",
-  "generatedAt": "2026-12-10 07:37:45",
+  "generatedAt": "2026-12-11 09:49:45",
   "indices": [
     {
       "code": "sh000001",
       "name": "上证指数",
-      "price": 3635.07,
-      "changePct": -0.12,
-      "change": -4.52,
-      "date": "2026-12-09",
-      "time": "16:14",
-      "amount": 685917040000
+      "price": 3613.32,
+      "changePct": -1.08,
+      "change": -39.39,
+      "date": "2026-12-11",
+      "time": "09:49",
+      "amount": 178336340000
     },
     {
       "code": "sz399001",
       "name": "深证成指",
-      "price": 10667.45,
-      "changePct": -0.94,
-      "change": -100.73,
-      "date": "2026-12-09",
-      "time": "16:14",
-      "amount": 735905180000
+      "price": 10583.06,
+      "changePct": -1.96,
+      "change": -212.04,
+      "date": "2026-12-11",
+      "time": "09:49",
+      "amount": 206721670000
     },
     {
       "code": "sz399006",
       "name": "创业板指",
-      "price": 2304.29,
-      "changePct": -1.35,
-      "change": -31.55,
-      "date": "2026-12-09",
-      "time": "16:14",
-      "amount": 320970390000
+      "price": 2275.38,
+      "changePct": -2.73,
+      "change": -63.93,
+      "date": "2026-12-11",
+      "time": "09:49",
+      "amount": 88185330000
     },
     {
       "code": "sh000300",
       "name": "沪深300",
-      "price": 3995.85,
-      "changePct": -0.45,
-      "change": -17.99,
-      "date": "2026-12-09",
-      "time": "16:14",
-      "amount": 362830240000
+      "price": 3958.32,
+      "changePct": -1.46,
+      "change": -58.63,
+      "date": "2026-12-11",
+      "time": "09:49",
+      "amount": 92901060000
     },
     {
       "code": "sh000688",
       "name": "科创50",
-      "price": 1381,
-      "changePct": 1.09,
-      "change": 14.84,
-      "date": "2026-12-09",
-      "time": "16:14",
-      "amount": 99749830000
+      "price": 1348.12,
+      "changePct": -2.81,
+      "change": -39.02,
+      "date": "2026-12-11",
+      "time": "09:49",
+      "amount": 24708270000
     },
     {
       "code": "bj899050",
       "name": "北证50",
-      "price": 815.79,
-      "changePct": -1.2,
-      "change": -9.91,
-      "date": "2026-12-09",
-      "time": "15:34",
-      "amount": 9522793900
+      "price": 804.68,
+      "changePct": -2.32,
+      "change": -19.08,
+      "date": "2026-12-11",
+      "time": "09:49",
+      "amount": 3274550700
     }
   ]
 }
