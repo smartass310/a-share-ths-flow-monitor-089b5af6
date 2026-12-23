@@ -1,66 +1,66 @@
 {
   "source": "腾讯公开行情",
-  "generatedAt": "2026-12-23 00:03:04",
+  "generatedAt": "2026-12-23 23:56:01",
   "indices": [
     {
       "code": "sh000001",
       "name": "上证指数",
-      "price": 3603.06,
-      "changePct": -0.58,
-      "change": -21.2,
-      "date": "2026-12-22",
+      "price": 3578.63,
+      "changePct": -0.68,
+      "change": -24.43,
+      "date": "2026-12-23",
       "time": "16:14",
-      "amount": 644187410000
+      "amount": 591529820000
     },
     {
       "code": "sz399001",
       "name": "深证成指",
-      "price": 10621.37,
-      "changePct": -1.95,
-      "change": -211.66,
-      "date": "2026-12-22",
+      "price": 10437.29,
+      "changePct": -1.73,
+      "change": -184.08,
+      "date": "2026-12-23",
       "time": "16:14",
-      "amount": 789826340000
+      "amount": 719487470000
     },
     {
       "code": "sz399006",
       "name": "创业板指",
-      "price": 2284.84,
-      "changePct": -3.4,
-      "change": -80.48,
-      "date": "2026-12-22",
+      "price": 2227.33,
+      "changePct": -2.52,
+      "change": -57.51,
+      "date": "2026-12-23",
       "time": "16:14",
-      "amount": 363548560000
+      "amount": 323208170000
     },
     {
       "code": "sh000300",
       "name": "沪深300",
-      "price": 3956.55,
-      "changePct": -0.78,
-      "change": -30.91,
-      "date": "2026-12-22",
+      "price": 3929.45,
+      "changePct": -0.68,
+      "change": -27.1,
+      "date": "2026-12-23",
       "time": "16:14",
-      "amount": 392555500000
+      "amount": 366023440000
     },
     {
       "code": "sh000688",
       "name": "科创50",
-      "price": 1280.35,
-      "changePct": -3.73,
-      "change": -49.63,
-      "date": "2026-12-22",
+      "price": 1246.21,
+      "changePct": -2.67,
+      "change": -34.14,
+      "date": "2026-12-23",
       "time": "16:14",
-      "amount": 87603290000
+      "amount": 79080740000
     },
     {
       "code": "bj899050",
       "name": "北证50",
-      "price": 804.67,
-      "changePct": -3.01,
-      "change": -24.98,
-      "date": "2026-12-22",
-      "time": "15:34",
-      "amount": 9301944000
+      "price": 781.82,
+      "changePct": -2.84,
+      "change": -22.85,
+      "date": "2026-12-23",
+      "time": "15:32",
+      "amount": 8118715300
     }
   ]
 }
