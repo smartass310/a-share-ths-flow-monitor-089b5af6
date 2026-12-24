@@ -14,7 +14,9 @@
       "industries": 90,
       "concepts": 387,
       "stocks": 5218
-    }
+    },
+    "lastAttempt": "2026-12-23 23:56:01",
+    "lastError": "fetch failed"
   },
   "industries": [
     {
